@@ -11,7 +11,7 @@ import { cn } from '@/lib/utils'
 import { Check } from 'lucide-react'
 
 const dropdownMenuVariants = cva(
-  'absolute z-10 mt-2 rounded-lg bg-white shadow-lg ring-2 ring-gray-200 focus:outline-none',
+  'absolute z-10 mt-2 rounded-lg bg-surface shadow-xl ring-1 ring-border/60 dark:ring-border focus:outline-none',
   {
     variants: {
       width: {
@@ -33,8 +33,8 @@ const dropdownItemVariants = cva(
   {
     variants: {
       variant: {
-        default: 'text-text-primary hover:bg-gray-100 hover:text-text-primary',
-        danger: 'text-red-600 hover:bg-red-50 hover:text-red-700',
+        default: 'text-text-primary hover:bg-gray-100 hover:text-text-primary dark:hover:bg-white/5',
+        danger: 'text-red-600 hover:bg-red-50 hover:text-red-700 dark:text-red-200 dark:hover:bg-red-900/30 dark:hover:text-red-100',
       },
     },
     defaultVariants: {
@@ -184,7 +184,7 @@ export const DropdownItem = forwardRef<HTMLButtonElement, DropdownItemProps>(
             type="button"
             className={cn(
               dropdownItemVariants({ variant }),
-              active && 'bg-gray-100',
+              active && 'bg-gray-100 dark:bg-white/5',
               disabled && 'cursor-not-allowed opacity-50',
               className
             )}

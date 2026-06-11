@@ -5,6 +5,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import fs from 'fs';
 import { generatePrompt, generateImage } from './imageGeneration.js';
+import SketchUpGenerator from './sketchupGenerator.js';
 import {
   getAllBuilds,
   getBuildsByType,
@@ -355,6 +356,44 @@ app.post('/api/generate-mockup', async (req, res) => {
   } catch (error) {
     console.error('Error generating mockup:', error);
     res.status(500).json({ error: error.message || 'Failed to generate mockup' });
+  }
+});
+
+// ==================== SketchUp Export Endpoint ====================
+
+// Export build as SketchUp Ruby script
+app.get('/api/builds/:id/export/sketchup', async (req, res) => {
+  try {
+    const buildId = parseInt(req.params.id);
+    const build = await getBuildById(buildId);
+
+    if (!build) {
+      return res.status(404).json({ error: 'Build not found' });
+    }
+
+    // Generate Ruby script
+    const generator = new SketchUpGenerator(build);
+    const rubyScript = generator.generate();
+
+    // Create safe filename
+    const safeName = build.name.replace(/[^a-zA-Z0-9]/g, '_');
+    const filename = `${safeName}_build_${buildId}.rb`;
+
+    // Send as downloadable file
+    res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+    res.setHeader('Content-Disposition', `attachment; filename="${filename}"`);
+    res.setHeader('X-Build-Name', build.name);
+    res.setHeader('X-Build-Type', build.furnitureType);
+
+    console.log(`✓ Generated SketchUp script for build ${buildId}: ${build.name}`);
+
+    res.send(rubyScript);
+  } catch (error) {
+    console.error('Error generating SketchUp script:', error);
+    res.status(500).json({
+      error: 'Failed to generate SketchUp script',
+      message: error.message
+    });
   }
 });
 

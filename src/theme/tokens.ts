@@ -6,234 +6,236 @@
  */
 
 /**
- * Light Mode - "Nordic Day"
- * Clean, fresh palette with natural warmth and professional depth
+ * Light Mode - "Atelier Grove"
+ * Sunlit atelier palette with deep greens, warm maple metals, and crisp slate accents.
  */
 export const lightMode = {
-  // Primary - Forest Pine: Deep evergreen with natural warmth
+  // Primary - Juniper Evergreen
   primary: {
-    50: '#f0f6f3',
-    100: '#e0eee8',
-    200: '#c1dcd1',
-    300: '#93c2af',
-    400: '#5da289',
-    500: '#2c7c5f', // Main brand color - accessible on white
-    600: '#236850',
-    700: '#1b5240',
-    800: '#143d30',
-    900: '#0e2921',
+    50: '#eaf5f1',
+    100: '#d2eae2',
+    200: '#b3dbcd',
+    300: '#87c5b3',
+    400: '#58a593',
+    500: '#348574', // Default brand tone
+    600: '#216558', // Button/background base
+    700: '#175044',
+    800: '#143a32',
+    900: '#0c2622',
   },
 
-  // Secondary - Warm Oak: Honey-toned natural wood
+  // Secondary - Ember Maple
   secondary: {
-    50: '#fcf9f4',
-    100: '#f8f2e9',
-    200: '#f1e4d3',
-    300: '#ead5ba',
-    400: '#ddbc94',
-    500: '#c49a6c', // Warm accent tone
-    600: '#a88057',
-    700: '#8b6743',
-    800: '#6c4f31',
-    900: '#4b3621',
+    50: '#fdf6ef',
+    100: '#f9e9d8',
+    200: '#f3d6bc',
+    300: '#e8bd9a',
+    400: '#d5a076',
+    500: '#bb8058',
+    600: '#98603f',
+    700: '#76472d',
+    800: '#573320',
+    900: '#3b2316',
   },
 
-  // Accent - Nordic Slate: Cool blue-grey with depth
+  // Accent - Fjord Slate
   accent: {
-    50: '#f4f7fa',
-    100: '#e8eff4',
-    200: '#d1deea',
-    300: '#afc7db',
-    400: '#81a5c4',
-    500: '#4c77a1', // Crisp accent - pairs with primary
-    600: '#3d638a',
-    700: '#2f4e70',
-    800: '#233a54',
-    900: '#182739',
+    50: '#ecf4fa',
+    100: '#d5e7f4',
+    200: '#b8d5ec',
+    300: '#8fbddd',
+    400: '#63a1c9',
+    500: '#4082b3',
+    600: '#2d6595',
+    700: '#204a72',
+    800: '#153352',
+    900: '#0f2239',
   },
 
   // Backgrounds and Surfaces
-  background: '#f3f5f7',      // Slightly darker grey for depth
-  surface: '#ffffff',         // Pure white
-  surfaceElevated: '#fdfeFF', // Slight blue tint for depth
+  background: '#f1f4f7',
+  surface: '#ffffff',
+  surfaceElevated: '#f8fafc',
 
   // Text
-  textPrimary: '#171f26',     // Deep charcoal - AAA contrast
-  textSecondary: '#475560',   // Medium grey - AA+ contrast
-  textTertiary: '#6b7d8c',    // Light grey - for hints
+  textPrimary: '#182024',
+  textSecondary: '#4f5e68',
+  textTertiary: '#768692',
 
   // Borders
-  border: '#e2e8ed',          // Subtle grey
-  borderStrong: '#cbd5de',    // Visible dividers
+  border: '#dce4eb',
+  borderStrong: '#c6d0d8',
 
   // Semantic Colors
   success: {
-    50: '#f1f7f3',
-    100: '#e2efe7',
-    200: '#c5dfcf',
-    300: '#9dc9af',
-    400: '#6dad89',
-    500: '#2d7a4f', // Moss Green - WCAG AA compliant (4.5:1)
-    600: '#2c744f',
-    700: '#225b3e',
-    800: '#19432e',
-    900: '#112d1f',
+    50: '#e9f6ef',
+    100: '#d1ecde',
+    200: '#aedec5',
+    300: '#81c9a7',
+    400: '#52ad85',
+    500: '#328c64',
+    600: '#236f51',
+    700: '#1b553e',
+    800: '#143d2d',
+    900: '#0c281e',
   },
 
   warning: {
-    50: '#fffbeb',
-    100: '#fef3c7',
-    200: '#fde68a',
-    300: '#fcd34d',
-    400: '#fbbf24',
-    500: '#b45309', // Deep Amber - WCAG AA compliant (4.5:1)
-    600: '#92400e',
-    700: '#78350f',
-    800: '#5c280b',
-    900: '#441e08',
+    50: '#fff8eb',
+    100: '#fee9c7',
+    200: '#fcd39a',
+    300: '#f9b86c',
+    400: '#ed9942',
+    500: '#c97321',
+    600: '#a65618',
+    700: '#803f12',
+    800: '#602d0d',
+    900: '#45200a',
   },
 
   error: {
-    50: '#fef2f2',
-    100: '#fee2e2',
-    200: '#fecaca',
-    300: '#fca5a5',
-    400: '#f87171',
-    500: '#dc2626', // Clay Red - WCAG AA compliant (4.5:1)
-    600: '#b91c1c',
-    700: '#991b1b',
-    800: '#7f1d1d',
-    900: '#671818',
+    50: '#fef0ef',
+    100: '#fcdedb',
+    200: '#f9c1bd',
+    300: '#f2968f',
+    400: '#e66862',
+    500: '#c93c3a',
+    600: '#a42b2b',
+    700: '#7d1e1f',
+    800: '#5c1517',
+    900: '#3f0f10',
   },
 
   info: {
-    50: '#eff6ff',
-    100: '#dbeafe',
-    200: '#bfdbfe',
-    300: '#93c5fd',
-    400: '#60a5fa',
-    500: '#3b82f6', // Nordic Sky - clear blue, accessible
-    600: '#2563eb',
-    700: '#1d4ed8',
-    800: '#1e40af',
-    900: '#1e3a8a',
+    50: '#ebf5ff',
+    100: '#d3e9ff',
+    200: '#b2d7fa',
+    300: '#87c0f5',
+    400: '#58a1eb',
+    500: '#347cd4',
+    600: '#225fb0',
+    700: '#194889',
+    800: '#103363',
+    900: '#0d2447',
   },
 } as const
+
 
 /**
- * Dark Mode - "Nordic Night"
- * Deep, sophisticated palette with luminous accents
+ * Dark Mode - "Atelier Dusk"
+ * Deep charcoal workshop palette with luminous juniper and copper highlights.
  */
 export const darkMode = {
-  // Primary - Luminous Sage: Soft green with glow
+  // Primary - Midnight Juniper
   primary: {
-    50: '#0e2921',
-    100: '#143d30',
-    200: '#1b5240',
-    300: '#236850',
-    400: '#3a8e6d',
-    500: '#5ab38f', // Main brand - accessible on dark backgrounds
-    600: '#7ac9ac',
-    700: '#9ddac3',
-    800: '#c1e8d9',
-    900: '#e0f4ed',
+    50: '#d2eae2',
+    100: '#b3dbcd',
+    200: '#8cccb7',
+    300: '#60ac98',
+    400: '#419385',
+    500: '#2c7c6d',
+    600: '#1e604e',
+    700: '#16463a',
+    800: '#0f3028',
+    900: '#0a221e',
   },
 
-  // Secondary - Birch Glow: Warm cream undertones
+  // Secondary - Smoked Copper
   secondary: {
-    50: '#4b3621',
-    100: '#6c4f31',
-    200: '#8b6743',
-    300: '#a88057',
-    400: '#c49a6c',
-    500: '#ddbc94', // Warm highlight
-    600: '#ead5ba',
-    700: '#f1e4d3',
-    800: '#f8f2e9',
-    900: '#fcf9f4',
+    50: '#f9ecdf',
+    100: '#f1d6c1',
+    200: '#e2bda2',
+    300: '#cd9e80',
+    400: '#b88365',
+    500: '#9e684e',
+    600: '#815139',
+    700: '#633b27',
+    800: '#46291b',
+    900: '#2f1b12',
   },
 
-  // Accent - Fjord Blue: Cool luminous accent
+  // Accent - Aurora Slate
   accent: {
-    50: '#182739',
-    100: '#233a54',
-    200: '#2f4e70',
-    300: '#3d638a',
-    400: '#5b89b4',
-    500: '#81b0d6', // Bright accent for dark mode
-    600: '#afd0e9',
-    700: '#d1e6f3',
-    800: '#e8f3fa',
-    900: '#f4f9fd',
+    50: '#e0edf7',
+    100: '#c4daec',
+    200: '#a0c3de',
+    300: '#76a5ca',
+    400: '#5189b6',
+    500: '#3a71a6',
+    600: '#295989',
+    700: '#1e4067',
+    800: '#152c49',
+    900: '#0e1e34',
   },
 
   // Backgrounds and Surfaces
-  background: '#0f171e',      // Deep navy-charcoal
-  surface: '#17212b',         // Elevated slate
-  surfaceElevated: '#202c39', // Higher elevation
+  background: '#0d1218',
+  surface: '#161e26',
+  surfaceElevated: '#1e2832',
 
   // Text
-  textPrimary: '#f1f5f9',     // Soft white - AAA contrast
-  textSecondary: '#cbd5e0',   // Light grey - AA+ contrast
-  textTertiary: '#94a3b1',    // Muted grey
+  textPrimary: '#e7ecf3',
+  textSecondary: '#c4cdd8',
+  textTertiary: '#939faf',
 
   // Borders
-  border: '#2d3c4b',          // Subtle dark border
-  borderStrong: '#475569',    // Visible dividers
+  border: '#2e3a46',
+  borderStrong: '#445465',
 
   // Semantic Colors
   success: {
-    50: '#112d1f',
-    100: '#19432e',
-    200: '#225b3e',
-    300: '#2c744f',
-    400: '#489a6f',
-    500: '#6ec498', // Aurora Green - luminous
-    600: '#9ddab8',
-    700: '#c5e8d5',
-    800: '#e2f4ec',
-    900: '#f1faf6',
+    50: '#d2ecde',
+    100: '#b4decb',
+    200: '#89c9a8',
+    300: '#60ac8b',
+    400: '#429372',
+    500: '#307a5d',
+    600: '#205f48',
+    700: '#174736',
+    800: '#103226',
+    900: '#0b231b',
   },
 
   warning: {
-    50: '#78350f',
-    100: '#92400e',
-    200: '#b45309',
-    300: '#d97706',
-    400: '#fb923c',
-    500: '#fdba74', // Golden Glow - warm amber
-    600: '#fed7aa',
-    700: '#feebcb',
-    800: '#fff7e4',
-    900: '#fffcf2',
+    50: '#faebd7',
+    100: '#f0d1ad',
+    200: '#e0b684',
+    300: '#cb9860',
+    400: '#b57e49',
+    500: '#996235',
+    600: '#7b4a26',
+    700: '#5e351b',
+    800: '#432513',
+    900: '#2d180d',
   },
 
   error: {
-    50: '#7f1d1d',
-    100: '#991b1b',
-    200: '#b91c1c',
-    300: '#dc2626',
-    400: '#ef5555',
-    500: '#f88b8b', // Rose Ember - soft red glow
-    600: '#fcb3b3',
-    700: '#fed2d2',
-    800: '#fee9e9',
-    900: '#fff5f5',
+    50: '#fae4e4',
+    100: '#eec6c6',
+    200: '#dea5a5',
+    300: '#c58282',
+    400: '#ad6565',
+    500: '#934949',
+    600: '#773434',
+    700: '#5c2424',
+    800: '#411818',
+    900: '#2c1010',
   },
 
   info: {
-    50: '#1e3a8a',
-    100: '#1e40af',
-    200: '#1d4ed8',
-    300: '#2563eb',
-    400: '#60a5fa',
-    500: '#93c5fd', // Ice Blue - luminous sky blue
-    600: '#bfdbfe',
-    700: '#dbeafe',
-    800: '#eff6ff',
-    900: '#f8faff',
+    50: '#dcebff',
+    100: '#c0d9fa',
+    200: '#9cc2ee',
+    300: '#77a6de',
+    400: '#598dcd',
+    500: '#4276bd',
+    600: '#2e5c99',
+    700: '#224275',
+    800: '#182e54',
+    900: '#101f3a',
   },
 } as const
+
 
 /**
  * Typography - Professional carpentry aesthetic

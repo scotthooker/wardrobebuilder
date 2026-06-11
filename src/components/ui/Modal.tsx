@@ -11,7 +11,7 @@ import { cn } from '@/lib/utils'
 import { X } from 'lucide-react'
 
 const modalVariants = cva(
-  'relative transform overflow-hidden rounded-xl bg-white text-left shadow-xl transition-all',
+  'relative transform overflow-hidden rounded-xl bg-surface text-left shadow-xl transition-all',
   {
     variants: {
       size: {
@@ -108,7 +108,7 @@ export const Modal = forwardRef<HTMLDivElement, ModalProps>(
                   {showCloseButton && (
                     <button
                       type="button"
-                      className="absolute right-4 top-4 rounded-lg p-1 text-text-tertiary transition-colors hover:bg-gray-100 hover:text-text-secondary focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
+                      className="absolute right-4 top-4 rounded-lg p-1 text-text-tertiary transition-colors hover:bg-gray-100 dark:hover:bg-white/5 hover:text-text-secondary focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:ring-offset-background"
                       onClick={onClose}
                       aria-label="Close modal"
                     >
@@ -175,7 +175,7 @@ export const ModalFooter = forwardRef<
   <div
     ref={ref}
     className={cn(
-      'flex items-center justify-end gap-3 border-t-2 border-gray-200 bg-gray-50 px-6 py-4',
+      'flex items-center justify-end gap-3 border-t-2 border-border bg-surface-elevated px-6 py-4',
       className
     )}
     {...props}

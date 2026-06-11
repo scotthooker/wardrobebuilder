@@ -26,9 +26,9 @@ const stepVariants = cva(
   {
     variants: {
       status: {
-        completed: 'text-primary-600',
-        current: 'text-primary-600',
-        upcoming: 'text-text-tertiary',
+        completed: 'text-primary-600 dark:text-primary-200',
+        current: 'text-primary-600 dark:text-primary-200',
+        upcoming: 'text-text-tertiary dark:text-text-secondary',
       },
       orientation: {
         horizontal: 'flex-1',
@@ -48,8 +48,8 @@ const stepCircleVariants = cva(
     variants: {
       status: {
         completed: 'border-primary-600 bg-primary-600 text-white',
-        current: 'border-primary-600 bg-white text-primary-600 ring-4 ring-primary-100',
-        upcoming: 'border-gray-300 bg-white text-text-tertiary',
+        current: 'border-primary-600 bg-surface text-primary-600 dark:text-text-primary ring-4 ring-primary-100 dark:ring-primary-900/40',
+        upcoming: 'border-border bg-surface text-text-tertiary dark:text-text-secondary',
       },
       clickable: {
         true: 'cursor-pointer hover:border-primary-500',
@@ -67,7 +67,7 @@ const stepLineVariants = cva('h-0.5 transition-all duration-200', {
   variants: {
     status: {
       completed: 'bg-primary-600',
-      upcoming: 'bg-gray-300',
+      upcoming: 'bg-border',
     },
     orientation: {
       horizontal: 'mx-4 flex-1',
@@ -176,7 +176,7 @@ export const ProgressStepper = forwardRef<HTMLDivElement, ProgressStepperProps>(
                   disabled={!isClickable}
                   className={cn(
                     stepCircleVariants({ status, clickable: isClickable }),
-                    'focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2'
+                    'focus:outline-none focus:ring-2 focus:ring-primary-400 focus:ring-offset-2 focus:ring-offset-background'
                   )}
                   aria-label={`Step ${index + 1}: ${step.label}`}
                   aria-current={status === 'current' ? 'step' : undefined}

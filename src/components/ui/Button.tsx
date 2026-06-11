@@ -10,26 +10,26 @@ import { cn } from '@/lib/utils'
 
 const buttonVariants = cva(
   // Base styles
-  'inline-flex items-center justify-center rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none',
+  'inline-flex items-center justify-center rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none',
   {
     variants: {
       variant: {
         primary:
-          'bg-primary-600 text-white border-2 border-primary-700 hover:bg-primary-700 hover:border-primary-800 focus:ring-primary-500 active:bg-primary-800',
+          'bg-primary-600 text-white border-2 border-primary-700 hover:bg-primary-700 hover:border-primary-800 focus:ring-primary-400 active:bg-primary-800',
         secondary:
-          'bg-secondary-600 text-white border-2 border-secondary-700 hover:bg-secondary-700 hover:border-secondary-800 focus:ring-secondary-500 active:bg-secondary-800',
+          'bg-secondary-600 text-white border-2 border-secondary-700 hover:bg-secondary-700 hover:border-secondary-800 focus:ring-secondary-400 active:bg-secondary-800',
         success:
-          'bg-green-600 text-white border-2 border-green-700 hover:bg-green-700 hover:border-green-800 focus:ring-green-500 active:bg-green-800',
+          'bg-success-600 text-white border-2 border-success-700 hover:bg-success-700 hover:border-success-800 focus:ring-success-400 active:bg-success-800',
         outline:
-          'bg-white text-text-primary border-2 border-gray-400 hover:border-primary-600 hover:bg-primary-50 focus:ring-primary-500 active:bg-primary-100',
+          'bg-surface text-text-primary border-2 border-border hover:border-primary-500 hover:bg-primary-50/70 dark:hover:bg-primary-900/30 focus:ring-primary-400 active:bg-surface-elevated dark:active:bg-surface',
         ghost:
-          'bg-transparent text-text-primary border-2 border-transparent hover:bg-gray-100 hover:text-text-primary focus:ring-primary-500 active:bg-gray-200',
+          'bg-transparent text-text-primary border-2 border-transparent hover:bg-surface/80 dark:hover:bg-white/5 focus:ring-primary-400 active:bg-surface/90 dark:active:bg-white/10',
         icon:
-          'bg-white text-text-primary border-2 border-gray-400 hover:bg-primary-50 hover:border-primary-600 focus:ring-primary-500 active:bg-primary-100',
+          'bg-surface text-text-primary border-2 border-border hover:bg-primary-50/70 dark:hover:bg-primary-900/30 hover:border-primary-500 focus:ring-primary-400 active:bg-surface-elevated dark:active:bg-surface',
         wizard:
-          'bg-primary-600 text-white border-2 border-primary-700 hover:bg-primary-700 hover:border-primary-800 focus:ring-primary-500 active:bg-primary-800 disabled:bg-gray-100 disabled:text-text-secondary disabled:border-gray-300',
+          'bg-primary-600 text-white border-2 border-primary-700 hover:bg-primary-700 hover:border-primary-800 focus:ring-primary-400 active:bg-primary-800 disabled:bg-surface disabled:text-text-secondary disabled:border-border',
         premium:
-          'bg-gradient-to-r from-primary-600 to-secondary-600 text-white border-2 border-primary-700 hover:from-primary-700 hover:to-secondary-700 hover:shadow-premium focus:ring-primary-500 active:shadow-premium-lg',
+          'bg-gradient-to-r from-primary-700 to-primary-800 text-white border-2 border-primary-900 hover:from-primary-800 hover:to-primary-900 hover:shadow-premium focus:ring-primary-400 active:shadow-premium-lg font-semibold',
       },
       size: {
         sm: 'px-3 py-1.5 text-sm gap-1.5',

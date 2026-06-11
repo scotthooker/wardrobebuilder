@@ -8,208 +8,210 @@
  * WCAG AAA compliant contrast ratios for optimal accessibility
  */
 
-/* Light Mode (Default) - "Nordic Day" */
+/* Light Mode (Default) - "Atelier Grove" */
 :root,
 :root.light {
-  /* Primary - Forest Pine (Deep evergreen with natural warmth) */
-  --color-primary-50: 240 246 243;
-  --color-primary-100: 224 238 232;
-  --color-primary-200: 193 220 209;
-  --color-primary-300: 147 194 175;
-  --color-primary-400: 93 162 137;
-  --color-primary-500: 44 124 95;      /* Main brand color - accessible on white */
-  --color-primary-600: 35 104 80;
-  --color-primary-700: 27 82 64;
-  --color-primary-800: 20 61 48;
-  --color-primary-900: 14 41 33;
+  /* Primary - Juniper Evergreen */
+  --color-primary-50: 234 245 241;
+  --color-primary-100: 210 234 226;
+  --color-primary-200: 179 219 205;
+  --color-primary-300: 135 197 179;
+  --color-primary-400: 88 165 147;
+  --color-primary-500: 52 133 116;       /* Default brand tone */
+  --color-primary-600: 33 101 88;        /* Button/background base */
+  --color-primary-700: 23 80 68;
+  --color-primary-800: 20 58 50;
+  --color-primary-900: 12 38 34;
 
-  /* Secondary - Warm Oak (Honey-toned natural wood) */
-  --color-secondary-50: 252 249 244;
-  --color-secondary-100: 248 242 233;
-  --color-secondary-200: 241 228 211;
-  --color-secondary-300: 234 213 186;
-  --color-secondary-400: 221 188 148;
-  --color-secondary-500: 196 154 108;   /* Warm accent tone */
-  --color-secondary-600: 168 128 87;
-  --color-secondary-700: 139 103 67;
-  --color-secondary-800: 108 79 49;
-  --color-secondary-900: 75 54 33;
+  /* Secondary - Ember Maple */
+  --color-secondary-50: 253 246 239;
+  --color-secondary-100: 249 233 216;
+  --color-secondary-200: 243 214 188;
+  --color-secondary-300: 232 189 154;
+  --color-secondary-400: 213 160 118;
+  --color-secondary-500: 187 128 88;
+  --color-secondary-600: 152 96 63;
+  --color-secondary-700: 118 71 45;
+  --color-secondary-800: 87 51 32;
+  --color-secondary-900: 59 35 22;
 
-  /* Accent - Nordic Slate (Cool blue-grey with depth) */
-  --color-accent-50: 244 247 250;
-  --color-accent-100: 232 239 244;
-  --color-accent-200: 209 222 234;
-  --color-accent-300: 175 199 219;
-  --color-accent-400: 129 165 196;
-  --color-accent-500: 76 119 161;       /* Crisp accent - pairs with primary */
-  --color-accent-600: 61 99 138;
-  --color-accent-700: 47 78 112;
-  --color-accent-800: 35 58 84;
-  --color-accent-900: 24 39 57;
+  /* Accent - Fjord Slate */
+  --color-accent-50: 236 244 250;
+  --color-accent-100: 213 231 244;
+  --color-accent-200: 184 213 236;
+  --color-accent-300: 143 189 221;
+  --color-accent-400: 99 161 201;
+  --color-accent-500: 64 130 179;
+  --color-accent-600: 45 101 149;
+  --color-accent-700: 32 74 114;
+  --color-accent-800: 21 51 82;
+  --color-accent-900: 15 34 57;
 
   /* Backgrounds & Surfaces */
-  --color-background: 243 245 247;      /* Slightly darker grey for depth */
-  --color-surface: 255 255 255;         /* Pure white */
-  --color-surface-elevated: 253 254 255; /* Slight blue tint for depth */
+  --color-background: 241 244 247;
+  --color-surface: 255 255 255;
+  --color-surface-elevated: 248 250 252;
 
   /* Text */
-  --color-text-primary: 23 31 38;       /* Deep charcoal - AAA contrast */
-  --color-text-secondary: 71 85 96;     /* Medium grey - AA+ contrast */
-  --color-text-tertiary: 107 125 140;   /* Light grey - for hints */
+  --color-text-primary: 24 32 36;
+  --color-text-secondary: 79 94 104;
+  --color-text-tertiary: 118 134 146;
 
   /* Border */
-  --color-border: 226 232 237;          /* Subtle grey */
-  --color-border-strong: 203 213 222;   /* Visible dividers */
+  --color-border: 220 228 235;
+  --color-border-strong: 198 208 216;
 
-  /* Semantic - Success (Moss Green) */
-  --color-success-50: 241 247 243;
-  --color-success-100: 226 239 231;
-  --color-success-200: 197 223 207;
-  --color-success-300: 157 201 175;
-  --color-success-400: 109 173 137;
-  --color-success-500: 45 122 79;       /* Darker green - WCAG AA (4.5:1) */
-  --color-success-600: 44 116 79;
-  --color-success-700: 34 91 62;
-  --color-success-800: 25 67 46;
-  --color-success-900: 17 45 31;
+  /* Semantic - Success (Garden Fern) */
+  --color-success-50: 233 246 239;
+  --color-success-100: 209 236 222;
+  --color-success-200: 174 222 197;
+  --color-success-300: 129 201 167;
+  --color-success-400: 82 173 133;
+  --color-success-500: 50 140 100;
+  --color-success-600: 35 111 81;
+  --color-success-700: 27 85 62;
+  --color-success-800: 20 61 45;
+  --color-success-900: 12 40 30;
 
-  /* Semantic - Warning (Amber Wood) */
-  --color-warning-50: 255 251 235;
-  --color-warning-100: 254 243 199;
-  --color-warning-200: 253 230 138;
-  --color-warning-300: 252 211 77;
-  --color-warning-400: 251 191 36;
-  --color-warning-500: 180 83 9;        /* Deep amber - WCAG AA (4.5:1) */
-  --color-warning-600: 146 64 14;
-  --color-warning-700: 120 53 15;
-  --color-warning-800: 92 40 11;
-  --color-warning-900: 68 30 8;
+  /* Semantic - Warning (Amber Resin) */
+  --color-warning-50: 255 248 235;
+  --color-warning-100: 254 233 199;
+  --color-warning-200: 252 211 154;
+  --color-warning-300: 249 184 108;
+  --color-warning-400: 237 153 66;
+  --color-warning-500: 201 115 33;
+  --color-warning-600: 166 86 24;
+  --color-warning-700: 128 63 18;
+  --color-warning-800: 96 45 13;
+  --color-warning-900: 69 32 10;
 
-  /* Semantic - Error (Clay Red) */
-  --color-error-50: 254 242 242;
-  --color-error-100: 254 226 226;
-  --color-error-200: 254 202 202;
-  --color-error-300: 252 165 165;
-  --color-error-400: 248 113 113;
-  --color-error-500: 220 38 38;         /* Darker red - WCAG AA (4.5:1) */
-  --color-error-600: 185 28 28;
-  --color-error-700: 153 27 27;
-  --color-error-800: 127 29 29;
-  --color-error-900: 103 24 24;
+  /* Semantic - Error (Kiln Clay) */
+  --color-error-50: 254 240 239;
+  --color-error-100: 252 222 219;
+  --color-error-200: 249 193 189;
+  --color-error-300: 242 150 143;
+  --color-error-400: 230 104 98;
+  --color-error-500: 201 60 58;
+  --color-error-600: 164 43 43;
+  --color-error-700: 125 30 31;
+  --color-error-800: 92 21 23;
+  --color-error-900: 63 15 16;
 
   /* Semantic - Info (Nordic Sky) */
-  --color-info-50: 239 246 255;
-  --color-info-100: 219 234 254;
-  --color-info-200: 191 219 254;
-  --color-info-300: 147 197 253;
-  --color-info-400: 96 165 250;
-  --color-info-500: 59 130 246;         /* Clear blue - accessible */
-  --color-info-600: 37 99 235;
-  --color-info-700: 29 78 216;
-  --color-info-800: 30 64 175;
-  --color-info-900: 30 58 138;
+  --color-info-50: 235 245 255;
+  --color-info-100: 211 233 255;
+  --color-info-200: 178 215 250;
+  --color-info-300: 135 192 245;
+  --color-info-400: 88 161 235;
+  --color-info-500: 52 124 212;
+  --color-info-600: 34 95 176;
+  --color-info-700: 25 72 137;
+  --color-info-800: 16 51 99;
+  --color-info-900: 13 36 71;
 }
 
-/* Dark Mode - "Nordic Night" */
+
+/* Dark Mode - "Atelier Dusk" */
 :root.dark {
-  /* Primary - Luminous Sage (Soft green with glow) */
-  --color-primary-50: 14 41 33;
-  --color-primary-100: 20 61 48;
-  --color-primary-200: 27 82 64;
-  --color-primary-300: 35 104 80;
-  --color-primary-400: 58 142 109;      /* Brightened for dark mode */
-  --color-primary-500: 90 179 143;      /* Main brand - accessible on dark */
-  --color-primary-600: 122 201 172;
-  --color-primary-700: 157 218 195;
-  --color-primary-800: 193 232 217;
-  --color-primary-900: 224 244 237;
+  /* Primary - Midnight Juniper */
+  --color-primary-50: 210 234 226;
+  --color-primary-100: 179 219 205;
+  --color-primary-200: 140 204 183;
+  --color-primary-300: 96 172 152;
+  --color-primary-400: 65 147 133;
+  --color-primary-500: 44 124 109;
+  --color-primary-600: 30 96 78;
+  --color-primary-700: 22 70 58;
+  --color-primary-800: 15 48 40;
+  --color-primary-900: 10 34 30;
 
-  /* Secondary - Birch Glow (Warm cream undertones) */
-  --color-secondary-50: 75 54 33;
-  --color-secondary-100: 108 79 49;
-  --color-secondary-200: 139 103 67;
-  --color-secondary-300: 168 128 87;
-  --color-secondary-400: 196 154 108;
-  --color-secondary-500: 221 188 148;   /* Warm highlight */
-  --color-secondary-600: 234 213 186;
-  --color-secondary-700: 241 228 211;
-  --color-secondary-800: 248 242 233;
-  --color-secondary-900: 252 249 244;
+  /* Secondary - Smoked Copper */
+  --color-secondary-50: 249 236 223;
+  --color-secondary-100: 241 214 193;
+  --color-secondary-200: 226 189 162;
+  --color-secondary-300: 205 158 128;
+  --color-secondary-400: 184 131 101;
+  --color-secondary-500: 158 104 78;
+  --color-secondary-600: 129 81 57;
+  --color-secondary-700: 99 59 39;
+  --color-secondary-800: 70 41 27;
+  --color-secondary-900: 47 27 18;
 
-  /* Accent - Fjord Blue (Cool luminous accent) */
-  --color-accent-50: 24 39 57;
-  --color-accent-100: 35 58 84;
-  --color-accent-200: 47 78 112;
-  --color-accent-300: 61 99 138;
-  --color-accent-400: 91 137 180;
-  --color-accent-500: 129 176 214;      /* Bright accent for dark mode */
-  --color-accent-600: 175 208 233;
-  --color-accent-700: 209 230 243;
-  --color-accent-800: 232 243 250;
-  --color-accent-900: 244 249 253;
+  /* Accent - Aurora Slate */
+  --color-accent-50: 224 237 247;
+  --color-accent-100: 196 218 236;
+  --color-accent-200: 160 195 222;
+  --color-accent-300: 118 165 202;
+  --color-accent-400: 81 137 182;
+  --color-accent-500: 58 113 166;
+  --color-accent-600: 41 89 137;
+  --color-accent-700: 30 64 103;
+  --color-accent-800: 21 44 73;
+  --color-accent-900: 14 30 52;
 
   /* Backgrounds & Surfaces */
-  --color-background: 15 23 30;         /* Deep navy-charcoal */
-  --color-surface: 23 33 43;            /* Elevated slate */
-  --color-surface-elevated: 32 44 57;   /* Higher elevation */
+  --color-background: 13 18 24;
+  --color-surface: 22 30 38;
+  --color-surface-elevated: 30 40 50;
 
   /* Text */
-  --color-text-primary: 241 245 249;    /* Soft white - AAA contrast */
-  --color-text-secondary: 203 213 224;  /* Light grey - AA+ contrast */
-  --color-text-tertiary: 148 163 177;   /* Muted grey */
+  --color-text-primary: 231 236 243;
+  --color-text-secondary: 196 205 216;
+  --color-text-tertiary: 147 159 175;
 
   /* Border */
-  --color-border: 45 60 75;             /* Subtle dark border */
-  --color-border-strong: 71 85 105;     /* Visible dividers */
+  --color-border: 46 58 70;
+  --color-border-strong: 68 84 101;
 
-  /* Semantic - Success (Aurora Green) */
-  --color-success-50: 17 45 31;
-  --color-success-100: 25 67 46;
-  --color-success-200: 34 91 62;
-  --color-success-300: 44 116 79;
-  --color-success-400: 72 154 111;
-  --color-success-500: 110 196 152;     /* Luminous green */
-  --color-success-600: 157 218 188;
-  --color-success-700: 197 232 213;
-  --color-success-800: 226 244 236;
-  --color-success-900: 241 250 246;
+  /* Semantic - Success (Night Garden) */
+  --color-success-50: 210 236 222;
+  --color-success-100: 180 222 203;
+  --color-success-200: 137 201 168;
+  --color-success-300: 96 172 139;
+  --color-success-400: 66 147 114;
+  --color-success-500: 48 122 93;
+  --color-success-600: 32 95 72;
+  --color-success-700: 23 71 54;
+  --color-success-800: 16 50 38;
+  --color-success-900: 11 35 27;
 
-  /* Semantic - Warning (Golden Glow) */
-  --color-warning-50: 120 53 15;
-  --color-warning-100: 146 64 14;
-  --color-warning-200: 180 83 9;
-  --color-warning-300: 217 119 6;
-  --color-warning-400: 251 146 60;
-  --color-warning-500: 253 186 116;     /* Warm amber glow */
-  --color-warning-600: 254 215 170;
-  --color-warning-700: 254 235 200;
-  --color-warning-800: 255 247 228;
-  --color-warning-900: 255 252 242;
+  /* Semantic - Warning (Smoked Amber) */
+  --color-warning-50: 250 235 215;
+  --color-warning-100: 240 209 173;
+  --color-warning-200: 224 182 132;
+  --color-warning-300: 203 152 96;
+  --color-warning-400: 181 126 73;
+  --color-warning-500: 153 98 53;
+  --color-warning-600: 123 74 38;
+  --color-warning-700: 94 53 27;
+  --color-warning-800: 67 37 19;
+  --color-warning-900: 45 24 13;
 
-  /* Semantic - Error (Rose Ember) */
-  --color-error-50: 127 29 29;
-  --color-error-100: 153 27 27;
-  --color-error-200: 185 28 28;
-  --color-error-300: 220 38 38;
-  --color-error-400: 239 85 85;
-  --color-error-500: 248 139 139;       /* Soft red glow */
-  --color-error-600: 252 179 179;
-  --color-error-700: 254 210 210;
-  --color-error-800: 254 233 233;
-  --color-error-900: 255 245 245;
+  /* Semantic - Error (Kiln Ember) */
+  --color-error-50: 250 228 228;
+  --color-error-100: 238 198 198;
+  --color-error-200: 222 165 165;
+  --color-error-300: 197 130 130;
+  --color-error-400: 173 101 101;
+  --color-error-500: 147 73 73;
+  --color-error-600: 119 52 52;
+  --color-error-700: 92 36 36;
+  --color-error-800: 65 24 24;
+  --color-error-900: 44 16 16;
 
-  /* Semantic - Info (Ice Blue) */
-  --color-info-50: 30 58 138;
-  --color-info-100: 30 64 175;
-  --color-info-200: 29 78 216;
-  --color-info-300: 37 99 235;
-  --color-info-400: 96 165 250;
-  --color-info-500: 147 197 253;        /* Luminous sky blue */
-  --color-info-600: 191 219 254;
-  --color-info-700: 219 234 254;
-  --color-info-800: 239 246 255;
-  --color-info-900: 248 250 255;
+  /* Semantic - Info (Polar Sky) */
+  --color-info-50: 220 235 255;
+  --color-info-100: 192 217 250;
+  --color-info-200: 156 194 238;
+  --color-info-300: 119 166 222;
+  --color-info-400: 89 141 205;
+  --color-info-500: 66 118 189;
+  --color-info-600: 46 92 153;
+  --color-info-700: 34 66 117;
+  --color-info-800: 24 46 84;
+  --color-info-900: 16 31 58;
 }
+
 
 /* Base Styles */
 :root {

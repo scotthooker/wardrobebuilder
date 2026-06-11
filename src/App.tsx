@@ -6,6 +6,7 @@ import { BuildListPage } from './pages/BuildListPage';
 import { BuildDetailPage } from './pages/BuildDetailPage';
 import { BuilderPage } from './pages/BuilderPage';
 import { ComparePage } from './pages/ComparePage';
+import { DragDropDemoPage } from './pages/DragDropDemoPage';
 import { EditPanel } from './components/editor/EditPanel';
 
 interface BackgroundCircleStyle {
@@ -36,6 +37,7 @@ function App(): React.JSX.Element {
               <Route path="/builder/new" element={<BuilderPage />} />
               <Route path="/build/:id" element={<BuildDetailPage />} />
               <Route path="/compare" element={<ComparePage />} />
+              <Route path="/demo/dragdrop" element={<DragDropDemoPage />} />
             </Routes>
           </main>
 

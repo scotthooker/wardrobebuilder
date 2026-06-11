@@ -62,10 +62,10 @@ describe('Button', () => {
     expect(screen.getByText('Secondary')).toHaveClass('bg-secondary-600')
 
     rerender(<Button variant="success">Success</Button>)
-    expect(screen.getByText('Success')).toHaveClass('bg-green-600')
+    expect(screen.getByText('Success')).toHaveClass('bg-success-600')
 
     rerender(<Button variant="outline">Outline</Button>)
-    expect(screen.getByText('Outline')).toHaveClass('bg-white')
+    expect(screen.getByText('Outline')).toHaveClass('bg-surface')
 
     rerender(<Button variant="ghost">Ghost</Button>)
     expect(screen.getByText('Ghost')).toHaveClass('bg-transparent')

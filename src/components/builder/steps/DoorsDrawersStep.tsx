@@ -282,7 +282,7 @@ export function DoorsDrawersStep({ configuration, updateConfiguration }: DoorsDr
                 className={`p-6 rounded-lg border-2 transition text-left ${
                   doorStyle === style.id
                     ? 'border-primary-600 bg-primary-50'
-                    : 'border-gray-300 bg-white hover:border-gray-400 hover:bg-gray-50'
+                    : 'border-border bg-surface hover:border-primary-500 hover:bg-primary-50/70 dark:hover:bg-primary-900/30'
                 }`}
               >
                 <div className="text-4xl mb-3">{style.icon}</div>

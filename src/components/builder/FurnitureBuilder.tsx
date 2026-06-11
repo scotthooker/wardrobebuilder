@@ -35,6 +35,9 @@ import { DeskStorageStep } from './steps/desk/DeskStorageStep'
 import { DeskAccessoriesStep } from './steps/desk/DeskAccessoriesStep'
 import { DeskReviewStep } from './steps/desk/DeskReviewStep'
 
+// Blueprint visualization
+import { BlueprintSidebar } from './visualization/BlueprintSidebar'
+
 // Types
 // Use a flexible configuration object that can hold any furniture type data
 export interface FurnitureConfiguration {
@@ -218,35 +221,45 @@ export function FurnitureBuilder({ onComplete, onCancel }: FurnitureBuilderProps
         </div>
       </div>
 
-      {/* Step Content */}
+      {/* Step Content with Blueprint Sidebar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <Card variant="elevated" padding="lg">
-          <CurrentStepComponent
-            configuration={configuration}
-            updateConfiguration={updateConfiguration}
-          />
-        </Card>
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          {/* Main content area - 2/3 width on large screens */}
+          <div className="lg:col-span-2">
+            <Card variant="elevated" padding="lg">
+              <CurrentStepComponent
+                configuration={configuration}
+                updateConfiguration={updateConfiguration}
+              />
+            </Card>
 
-        {/* Navigation Buttons */}
-        <div className="mt-8 flex justify-between">
-          <Button
-            variant="outline"
-            size="lg"
-            onClick={navigationState.isFirstStep ? onCancel : handleBack}
-            leftIcon={<ChevronLeft className="w-5 h-5" />}
-          >
-            {navigationState.isFirstStep ? 'Cancel' : 'Back'}
-          </Button>
+            {/* Navigation Buttons */}
+            <div className="mt-8 flex justify-between">
+              <Button
+                variant="outline"
+                size="lg"
+                onClick={navigationState.isFirstStep ? onCancel : handleBack}
+                leftIcon={<ChevronLeft className="w-5 h-5" />}
+              >
+                {navigationState.isFirstStep ? 'Cancel' : 'Back'}
+              </Button>
 
-          <Button
-            variant="wizard"
-            size="lg"
-            onClick={handleNext}
-            disabled={!navigationState.canProceed}
-            rightIcon={<ChevronRight className="w-5 h-5" />}
-          >
-            {navigationState.isLastStep ? 'Complete Build' : 'Next'}
-          </Button>
+              <Button
+                variant="wizard"
+                size="lg"
+                onClick={handleNext}
+                disabled={!navigationState.canProceed}
+                rightIcon={<ChevronRight className="w-5 h-5" />}
+              >
+                {navigationState.isLastStep ? 'Complete Build' : 'Next'}
+              </Button>
+            </div>
+          </div>
+
+          {/* Blueprint sidebar - 1/3 width on large screens */}
+          <div className="lg:col-span-1">
+            <BlueprintSidebar configuration={configuration} />
+          </div>
         </div>
       </div>
     </div>

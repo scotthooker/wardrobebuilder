@@ -11,7 +11,7 @@ import { cn } from '@/lib/utils'
 import { X } from 'lucide-react'
 
 const drawerVariants = cva(
-  'fixed inset-y-0 flex flex-col bg-white shadow-xl',
+  'fixed inset-y-0 flex flex-col bg-surface shadow-xl',
   {
     variants: {
       position: {
@@ -124,7 +124,7 @@ export const Drawer = forwardRef<HTMLDivElement, DrawerProps>(
                       <div className="absolute right-4 top-4 z-10">
                         <button
                           type="button"
-                          className="rounded-lg p-2 text-text-tertiary transition-colors hover:bg-gray-100 hover:text-text-secondary focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
+                          className="rounded-lg p-2 text-text-tertiary transition-colors hover:bg-gray-100 dark:hover:bg-white/5 hover:text-text-secondary focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:ring-offset-background"
                           onClick={onClose}
                           aria-label="Close drawer"
                         >
@@ -154,7 +154,7 @@ export const DrawerHeader = forwardRef<
   <div
     ref={ref}
     className={cn(
-      'border-b-2 border-gray-200 px-6 py-4',
+      'border-b-2 border-border px-6 py-4',
       className
     )}
     {...props}
@@ -200,7 +200,7 @@ export const DrawerFooter = forwardRef<
   <div
     ref={ref}
     className={cn(
-      'flex items-center justify-end gap-3 border-t-2 border-gray-200 bg-gray-50 px-6 py-4',
+      'flex items-center justify-end gap-3 border-t-2 border-border bg-surface-elevated px-6 py-4',
       className
     )}
     {...props}
